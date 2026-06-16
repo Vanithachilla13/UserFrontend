@@ -1,0 +1,29 @@
+Your ApplicationId <input type="text" [(ngModel)]="m" >
+<button (click)="viewHandler()">view Your RentalApplication</button>
+<h3>Your RentalApplication</h3>
+<table border="1">
+  <tr>
+    <td>ApplicationId</td>
+    <td>UserId</td>
+    <td>OwnerId</td>
+    <td>PropertyId</td>
+    <td>Notes</td>
+    <td>Status</td>
+    <td>AppliedAt</td>
+    <td>ReviewedAt</td>
+  </tr>
+  
+    <tr *ngIf="pr">
+    <td>{{pr.applicationId}}</td>
+    <td>{{pr.userId}}</td>
+    <td>{{pr.ownerId}}</td>
+    <td>{{pr.propertyId}}</td>
+    <td>{{pr.notes}}</td>
+    <td>{{pr.status}}</td>
+    <td>{{pr.appliedAt}}</td>
+    <td>{{pr.reviewedAt}}</td>
+  </tr>
+ 
+  
+</table>
+

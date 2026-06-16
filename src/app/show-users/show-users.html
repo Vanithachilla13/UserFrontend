@@ -1,0 +1,23 @@
+<h3>Users data</h3>
+<table border="1">
+    <tr>
+        <td>UserId</td>
+        <td>Name</td>
+        <td>Phone</td>
+        <td>Email</td>
+        <td>Password</td>
+        <td>RegisteredAt</td>
+        <td>Role</td>
+    </tr>
+    @for(u of users;track u.userID){
+        <tr>
+            <td>{{u.userID}}</td>
+            <td>{{u.name}}</td>
+            <td>{{u.phone}}</td>
+            <td>{{u.email}}</td>
+            <td>{{u.password}}</td>
+            <td>{{u.registeredAt}}</td>
+            <td>{{u.role}}</td>
+        </tr>
+    }
+</table>

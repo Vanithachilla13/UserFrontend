@@ -1,0 +1,23 @@
+<button (click)="viewHandler()">view Properties</button>
+<h3>Slots available</h3>
+<table border="1">
+  <tr>
+    <td>Location</td>
+    <td>Address</td>
+    <td>Price</td>
+    <td>Description</td>
+    <td>SizeInSqFt</td>
+    <td>image_url</td>
+  </tr>
+  @for(s of pr;track s.location){
+    <tr>
+    <td>{{s.location}}</td>
+    <td>{{s.address}}</td>
+    <td>{{s.price}}</td>
+    <td>{{s.description}}</td>
+    <td>{{s.sizeInSqFt}}</td>
+    <td>{{s.image_url}}</td>
+  </tr>
+ 
+  }
+</table>

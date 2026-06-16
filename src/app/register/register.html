@@ -1,0 +1,13 @@
+<div class="reg">
+    <h2>Register</h2>
+    UserId <input type ="text" [(ngModel)] = "u.userID"><br>
+    Name <input type="text" [(ngModel)]="u.name"><br>
+    Phone <input type="text" [(ngModel)]="u.phone"><br>
+    Email <input type="text"[(ngModel)]="u.email"><br>
+    Password <input type="text"[(ngModel)]="u.password"><br>
+    
+    <h2>Please select a role</h2>
+    <input type= "radio" name="role" [(ngModel)]="u.role" value="Owner">Owner<br>
+    <input type= "radio" name="role" [(ngModel)]="u.role" value="Tenant">Tenant<br>
+    <button (click)="register()">Register</button>
+</div>
