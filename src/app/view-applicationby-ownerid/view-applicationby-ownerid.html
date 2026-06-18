@@ -1,0 +1,27 @@
+<h2>View Applications</h2>
+
+<button (click)="viewHandler()">Show Applications</button>
+<table border="1">
+    <tr>
+        <td>Application ID</td>
+        <td>User ID</td>
+        <td>Owner ID</td>
+        <td>Property ID</td>
+        <td>Notes</td>
+        <td>Status</td>
+        <td>Applied At</td>
+        <td>Reviewed At</td>
+    </tr>
+    @for(a of applications;track a.applicationId){
+        <tr>
+            <td>{{a.applicationId}}</td>
+            <td>{{a.userId}}</td>
+            <td>{{a.ownerId}}</td>
+            <td>{{a.propertyId}}</td>
+            <td>{{a.notes}}</td>
+            <td>{{a.status}}</td>
+            <td>{{a.appliedAt}}</td>
+            <td>{{a.reviewedAt}}</td>
+        </tr>
+    }
+</table>

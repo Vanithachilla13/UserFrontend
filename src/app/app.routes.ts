@@ -9,16 +9,20 @@ import { ViewRentalapplication } from './view-rentalapplication/view-rentalappli
 import { UpdateUser } from './update-user/update-user';
 import { UpdateApplication } from './update-application/update-application';
 import { DeleteApplication } from './delete-application/delete-application';
+import { ViewApplicationbyOwnerid } from './view-applicationby-ownerid/view-applicationby-ownerid';
+import { ViewProfile } from './view-profile/view-profile';
 
 export const routes: Routes = [
     {path:"register", component:Register},
     {path:"login", component:Login},
+    {path:"view-profile", component:ViewProfile},
     {path:"show-users",component:ShowUsers},
     {path:"update-user",component:UpdateUser},
     {path:"add-property",component:AddProperty},
     {path:"view-property",component:ViewProperty},
     {path:"add-rentalapplication",component:AddRentalapplication},
     {path:"view-yourapplication",component:ViewRentalapplication},
+    {path:"view-applicationby-ownerid",component:ViewApplicationbyOwnerid},
     {path:"update-application",component:UpdateApplication},
     {path:"delete-application",component:DeleteApplication}
 

@@ -20,6 +20,7 @@ export class Login {
    login(){
      this.client.post("http://localhost:5191/api/User/login",this.l)
      .subscribe(res=>{this.result = res;
+                      alert(JSON.stringify(this.result));
                localStorage.setItem("token",this.result.token);})
                  
   }

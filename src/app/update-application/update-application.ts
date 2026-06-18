@@ -19,6 +19,7 @@ export class UpdateApplication {
   headers=new HttpHeaders({
     'Authorization':'Bearer '+this.token
   })
+  
   update(){
      this.client.put(`http://localhost:5091/api/RentalApplications/${this.m}`,{headers:this.headers})
      .subscribe({next:(data)=>{JSON.stringify(data)},

@@ -16,6 +16,13 @@ export class UpdateUser {
   constructor(private client:HttpClient){
     
   }
+  viewHandler(){
+    this.client.get(`http://localhost:5191/api/User/${this.m}`)
+    .subscribe({
+      next:(data)=>{this.u=data;},
+      error:(err)=>{alert(JSON.stringify(err))}
+    })
+  }
   update(){
     this.client.put(`http://localhost:5191/api/User/${this.m}`,this.u)
     .subscribe({

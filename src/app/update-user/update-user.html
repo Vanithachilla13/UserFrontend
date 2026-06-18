@@ -1,11 +1,14 @@
-Your UserId <input type="text" [(ngModel)]="m">
+Your UserId <input type="text" [(ngModel)]="m"><br>
+<button (click)="viewHandler()">View Profile</button>
+
 <h2>Update Your Profile</h2>
 Name <input type="text" [(ngModel)]="u.name"><br>
 Phone <input type="text" [(ngModel)]="u.phone"><br>
-Email <input type="text"[(ngModel)]="u.email"><br>
-Password <input type="text"[(ngModel)]="u.password"><br>
-Role<br>
-<input type= "radio" name="role" [(ngModel)]="u.role" value="Owner">Owner<br>
-<input type= "radio" name="role" [(ngModel)]="u.role" value="Tenant">Tenant<br>
-<button (click)="update()">Update</button>
+Email <input type="text" [(ngModel)]="u.email"><br>
+Password <input type="text" [(ngModel)]="u.password"><br>
 
+Role<br>
+<input type="radio" name="role" [(ngModel)]="u.role" value="Owner">Owner<br>
+<input type="radio" name="role" [(ngModel)]="u.role" value="Tenant">Tenant<br>
+
+<button (click)="update()">Update</button>

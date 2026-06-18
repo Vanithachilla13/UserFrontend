@@ -1,0 +1,32 @@
+Enter your UserId<input type="text" [(ngModel)]="m"><br>
+<button (click)="viewHandler()">View Profile</button><br>
+
+<h3>Your Profile</h3>
+<table border="2">
+  <tr>
+    <td>UserId</td>
+    <td>Name</td>
+    <td>Phone</td>
+    <td>Email</td>
+    <td>Password</td>
+    <td>RegisteredAt</td>
+    <td>Role</td>
+    
+</tr>
+    
+    <tr *ngIf="pr">
+    
+    <td>{{pr.userID}}</td>
+    <td>{{pr.name}}</td>
+    <td>{{pr.phone}}</td>
+    <td>{{pr.email}}</td>
+    <td>{{pr.password}}</td>
+    <td>{{pr.registeredAt}}</td>
+    <td>{{pr.role}}</td>
+  
+</tr>
+</table><br>
+
+
+
+
